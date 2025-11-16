@@ -1,0 +1,18 @@
+- [x] Add Tailwind CDN script and config to index.html (with Tajawal font)
+- [x] Replace services section in index.html with carousel structure (Arabic header, site services, material symbols icons, "اعرف المزيد" button)
+- [x] Add custom styles to styles.css for glow-circle animations and scrollbar-hide class
+- [x] Add background, glow effects, and animations to hero slide content and indicators
+- [ ] Test carousel functionality and responsiveness
+- [ ] Adjust text alignment for RTL if needed
+- [ ] Verify animations work on different devices
+- [ ] Split website into separate pages for each section
+  - [ ] Modify index.html to be home page with hero and links to sections
+  - [ ] Create about.html
+  - [ ] Create team.html
+  - [ ] Create services.html
+  - [ ] Create projects.html
+  - [ ] Create testimonials.html
+  - [ ] Create contact.html
+  - [ ] Create faq.html
+  - [ ] Update navigation links in all pages
+  - [ ] Test navigation between pages

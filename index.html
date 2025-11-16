@@ -1,0 +1,1187 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>سمسار التقنية لأنظمة الأمن والمراقبة</title>
+  <meta name="description" content="سمسار التقنية — تركيب أنظمة أمنية وكاميرات مراقبة. حلول متكاملة للمنازل والمتاجر والمؤسسات." />
+  <link rel="icon" href="assets/images/log.jpeg" type="image/jpeg" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet" integrity="sha384-PJsj/BTMqILvmcej7Bhs/BRvRrDpJjyF3A2AgiCwHKp4xHdO4LjU1yqSKrK8XQF" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+  <style>
+        .glow-circle {
+            position: absolute;
+            border-radius: 9999px;
+            filter: blur(100px);
+            opacity: 0.3;
+            pointer-events: none;
+        }
+    </style>
+  <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4f8cff", /* Bright Blue */
+              "background-light": "#f5f6f8",
+              "background-dark": "#0f1623",
+              "heading-blue": "#124673",
+              "body-gray-blue": "#5a6c7d",
+              "accent-turquoise": "#7df5d4",
+              "neutral-silver": "#e9ecef"
+            },
+            fontFamily: {
+              "display": ["Tajawal", "sans-serif"]
+            },
+            borderRadius: {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+  <script src="dynamic-hero.js" defer></script>
+</head>
+<body>
+  <!-- Splash Screen -->
+  <div id="splash-screen" class="splash-screen">
+    <div class="splash-content">
+      <div class="splash-logo">
+        <img src="assets/images/log.jpeg" alt="سمسار التقنية" class="splash-logo-img">
+        <div class="splash-logo-text">
+          <div class="splash-brand-name">سمسار التقنية</div>
+          <div class="splash-brand-tagline">حلول أنظمة الأمن والمراقبة</div>
+        </div>
+      </div>
+      <div class="splash-loader">
+        <div class="loader-bar"></div>
+        <div class="loader-text">جاري التحميل...</div>
+      </div>
+    </div>
+  </div>
+
+  <a class="floating-whatsapp" href="https://wa.me/966502604783" target="_blank" aria-label="تواصل عبر واتساب">💬</a>
+  <a class="floating-contact" href="tel:+966502604783" target="_blank" aria-label="اتصل بنا">📞</a>
+  <a class="floating-shop-now shop-button above" href="#services" target="_blank" aria-label="تسوق الان">
+    <span class="shop-icon">🛒</span>
+    <span class="shop-text">تسوق الآن</span>
+  </a>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="assets/images/log.jpeg" alt="سمسار التقنية" class="logo">
+        <div class="brand-text">
+          <div class="brand-name">سمسار التقنية</div>
+          <div class="brand-tagline">حلول أنظمة الأمن والمراقبة</div>
+        </div>
+      </div>
+      <nav>
+        <button class="hamburger" id="hamburger" aria-label="فتح القائمة" type="button">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+        <ul id="nav-menu">
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#team">فريقنا</a></li>
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#projects">المشاريع</a></li>
+          <li><a href="#testimonials">آراء العملاء</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+          <li><a href="#faq">الأسئلة الشائعة</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+
+
+        <a href="#services" class="nav-shop-now shop-button" aria-label="تسوق الآن" accesskey="s" title="تسوق الآن (S)">
+          <span class="shop-icon">🛒</span>
+          <span class="shop-text">تسوق الآن</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay"></div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <div class="mobile-menu-header">
+      <button class="mobile-menu-close" aria-label="إغلاق القائمة">&times;</button>
+    </div>
+    <ul class="mobile-nav-menu">
+      <li><a href="#home">الرئيسية</a></li>
+      <li><a href="#about">من نحن</a></li>
+      <li><a href="#team">فريقنا</a></li>
+      <li><a href="#services">الخدمات</a></li>
+      <li><a href="#projects">المشاريع</a></li>
+      <li><a href="#testimonials">آراء العملاء</a></li>
+      <li><a href="#contact">تواصل معنا</a></li>
+      <li><a href="#faq">الأسئلة الشائعة</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-slides">
+        <!-- Slide 1 -->
+        <div class="slide active" style="background-image: url('assets/images/hero/hero1.jpg');">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <h1 class="slide-title">حلول أمنية متكاملة من سمسار التقنية</h1>
+            <p class="slide-description">نحن نقدم حلول أمنية متكاملة ومتطورة لضمان سلامة أعمالك وممتلكاتك</p>
+            <div class="slide-features">
+              <span>🔒 أنظمة أمنية متقدمة</span>
+              <span>📹 كاميرات عالية الدقة</span>
+              <span>🛡️ حماية شاملة</span>
+            </div>
+            <div class="slide-buttons">
+              <a href="#projects" class="btn btn-primary">اكتشف أنظمتنا</a>
+              <a href="#contact" class="btn btn-secondary">تحدث مع خبير</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide" style="background-image: url('assets/images/hero/hero2.jpg');">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <h1 class="slide-title">كاميرات مراقبة ذكية</h1>
+            <p class="slide-description">كاميرات عالية الدقة مع رؤية ليلية ورصد حركة متقدم لأمان منزلك</p>
+            <div class="slide-features">
+              <span>🌙 رؤية ليلية</span>
+              <span>🤖 ذكاء اصطناعي</span>
+              <span>📱 مراقبة عن بعد</span>
+            </div>
+            <div class="slide-buttons">
+              <a href="#services" class="btn btn-primary">تعرف على الخدمات</a>
+              <a href="#contact" class="btn btn-secondary">اطلب استشارة</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide" style="background-image: url('assets/images/hero/hero3.jpg');">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <h1 class="slide-title">أنظمة إنذار متقدمة</h1>
+            <p class="slide-description">حماية فورية مع إنذار ذكي متصل مباشرة بمركز الأمن والشرطة</p>
+            <div class="slide-features">
+              <span>🚨 إنذار فوري</span>
+              <span>📞 ربط بالطوارئ</span>
+              <span>⚡ استجابة سريعة</span>
+            </div>
+            <div class="slide-buttons">
+              <a href="#services" class="btn btn-primary">اكتشف الأنظمة</a>
+              <a href="#contact" class="btn btn-secondary">تواصل الآن</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide" style="background-image: url('assets/images/hero/hero4.jpg');">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <h1 class="slide-title">أنظمة التحكم بالدخول</h1>
+            <p class="slide-description">تحكم ذكي بالدخول باستخدام البصمات والتعرف على الوجه لأمان متقدم</p>
+            <div class="slide-features">
+              <span>🔐 تحكم بالدخول</span>
+              <span>👤 تعرف على الوجه</span>
+              <span>📊 سجلات آمنة</span>
+            </div>
+            <div class="slide-buttons">
+              <a href="#services" class="btn btn-primary">تعرف على الأنظمة</a>
+              <a href="#contact" class="btn btn-secondary">اطلب عرض سعر</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="slide" style="background-image: url('assets/images/hero/hero5.webp');">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <h1 class="slide-title">غرف التحكم المركزية</h1>
+            <p class="slide-description">مراقبة شاملة من غرفة تحكم مركزية متطورة لإدارة الأمن بكفاءة</p>
+            <div class="slide-features">
+              <span>📺 شاشات متعددة</span>
+              <span>🎛️ لوحات تحكم</span>
+              <span>📡 مراقبة فورية</span>
+            </div>
+            <div class="slide-buttons">
+              <a href="#projects" class="btn btn-primary">شاهد المشاريع</a>
+              <a href="#contact" class="btn btn-secondary">تواصل معنا</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Controls -->
+      <div class="slide-nav">
+        <button class="nav-btn prev-btn" aria-label="الشريحة السابقة">
+          <span class="material-symbols-outlined">chevron_right</span>
+        </button>
+        <button class="nav-btn next-btn" aria-label="الشريحة التالية">
+          <span class="material-symbols-outlined">chevron_left</span>
+        </button>
+      </div>
+
+      <!-- Slide Indicators -->
+      <div class="slide-indicators">
+        <button class="indicator active" data-slide="0" aria-label="الشريحة 1"></button>
+        <button class="indicator" data-slide="1" aria-label="الشريحة 2"></button>
+        <button class="indicator" data-slide="2" aria-label="الشريحة 3"></button>
+        <button class="indicator" data-slide="3" aria-label="الشريحة 4"></button>
+        <button class="indicator" data-slide="4" aria-label="الشريحة 5"></button>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="progress-bar">
+        <div class="progress"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">من نحن</h2>
+        <div class="about-grid">
+          <div class="about-content">
+            <p>سمسار التقنية هي شركة متخصصة في تقديم حلول أنظمة الأمن والمراقبة المتكاملة في المملكة العربية السعودية. نحن نعمل مع أفضل العلامات التجارية العالمية لضمان أعلى مستويات الجودة والأداء.</p>
+            <p>منذ تأسيسنا في عام 2023، قمنا بتنفيذ أكثر من 250 مشروعاً ناجحاً في مختلف القطاعات، من المنازل السكنية إلى المجمعات التجارية والمصانع والمستشفيات.</p>
+            <p>فريقنا من المهندسين والفنيين المعتمدين يضمن تركيب وصيانة احترافية لجميع أنظمتنا، مع تقديم دعم فني على مدار 24 ساعة.</p>
+          </div>
+          <div class="about-images">
+            <img src="assets/images/log.jpeg" alt="سمسار التقنية" class="about-img">
+          </div>
+        </div>
+        <div class="about-highlights">
+          <div class="about-highlight">
+            <span>🔧</span>
+            <span>تركيب وصيانة احترافية</span>
+          </div>
+          <div class="about-highlight">
+            <span>🌍</span>
+            <span>تغطية شاملة للمملكة</span>
+          </div>
+          <div class="about-highlight">
+            <span>⚡</span>
+            <span>دعم فني 24/7</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section">
+      <div class="container">
+        <h2 class="section-title">فريقنا</h2>
+        <p class="section-subtitle">فريقنا من المهندسين والفنيين المعتمدين يضمن أعلى مستويات الجودة والاحترافية في جميع مشاريعنا</p>
+        <div class="team-grid">
+          <div class="team-member">
+            <div class="team-photo">
+              <img src="assets/images/log.jpeg" alt="محمد المدير" class="team-img">
+            </div>
+            <div class="team-info">
+              <h4 class="team-name">محمد</h4>
+              <p class="team-position">مدير</p>
+              <p class="team-description">مدير الشركة بخبرة واسعة في إدارة المشاريع الأمنية والتقنية</p>
+            </div>
+          </div>
+          <div class="team-member">
+            <div class="team-photo">
+              <img src="assets/images/log.jpeg" alt="علي المشرف" class="team-img">
+            </div>
+            <div class="team-info">
+              <h4 class="team-name">علي</h4>
+              <p class="team-position">المشرف الميداني</p>
+              <p class="team-description">مشرف ميداني متخصص في الإشراف على تنفيذ المشاريع والتأكد من الجودة</p>
+            </div>
+          </div>
+          <div class="team-member">
+            <div class="team-photo">
+              <img src="assets/images/log.jpeg" alt="خالد المهندس" class="team-img">
+            </div>
+            <div class="team-info">
+              <h4 class="team-name">خالد</h4>
+              <p class="team-position">مهندس</p>
+              <p class="team-description">مهندس أنظمة أمنية معتمد متخصص في التصميم والتطوير التقني</p>
+            </div>
+          </div>
+          <div class="team-member">
+            <div class="team-photo">
+              <img src="assets/images/log.jpeg" alt="طارق الفني" class="team-img">
+            </div>
+            <div class="team-info">
+              <h4 class="team-name">طارق</h4>
+              <p class="team-position">فني</p>
+              <p class="team-description">فني محترف في تركيب وصيانة جميع أنواع الأنظمة الأمنية والتقنية</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gradient-to-br from-background-light to-background-dark relative overflow-hidden">
+      <div class="glow-circle bg-primary top-10 left-10"></div>
+      <div class="glow-circle bg-accent top-40 right-20"></div>
+      <div class="glow-circle bg-accent-turquoise bottom-20 left-1/4"></div>
+      <div class="glow-circle bg-primary bottom-10 right-10"></div>
+
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl md:text-5xl font-bold text-heading-blue mb-4 font-display">خدماتنا</h2>
+          <p class="text-body-gray-blue text-lg max-w-2xl mx-auto">
+            نقدم مجموعة شاملة من حلول الأمن والمراقبة المتكاملة بأحدث التقنيات العالمية
+          </p>
+        </div>
+
+        <div class="relative">
+          <div class="services-carousel flex overflow-x-auto scrollbar-hide gap-6 pb-4" style="scroll-snap-type: x mandatory;">
+
+            <!--====== عنصر خدمة (نموذج ثابت) ======-->
+            <!-- يتم تكراره لكل خدمة -->
+            <!--===== كاميرات المراقبة =====-->
+            <div class="service-card flex-none w-80 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-6 shadow-2xl hover:shadow-primary/20 transition-all duration-300"
+              style="scroll-snap-align: start;" data-service="cctv">
+              <div class="text-center">
+                <img loading="lazy" class="service-thumb mx-auto mb-4" src="assets/images/services/1.jpg" alt="كاميرات المراقبة">
+                <h3 class="text-xl font-bold text-heading-blue mb-3">كاميرات المراقبة</h3>
+                <p class="text-body-gray-blue mb-4">
+                  كاميرات بدقة عالية، رؤية ليلية، ذكاء اصطناعي وتحليل فيديو متقدم.
+                </p>
+                <button onclick="openService('cctv')" class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">
+                  عرض
+                </button>
+              </div>
+            </div>
+
+            <!--===== أنظمة الإنذار =====-->
+            <div class="service-card flex-none w-80 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-6 shadow-2xl hover:shadow-primary/20 transition-all duration-300"
+              style="scroll-snap-align: start;" data-service="alarm">
+              <div class="text-center">
+                <img loading="lazy" class="service-thumb mx-auto mb-4" src="assets/images/services/2.jpg" alt="أنظمة الإنذار">
+                <h3 class="text-xl font-bold text-heading-blue mb-3">أنظمة الإنذار</h3>
+                <p class="text-body-gray-blue mb-4">انذار سرقة + انذار حريق بأنظمة احترافية متصلة بالشبكة.</p>
+                <button onclick="openService('alarm')" class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">
+                  عرض
+                </button>
+              </div>
+            </div>
+
+            <!--===== التحكم بالدخول =====-->
+            <div class="service-card flex-none w-80 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-6 shadow-2xl hover:shadow-primary/20 transition-all duration-300"
+              style="scroll-snap-align: start;" data-service="access">
+              <div class="text-center">
+                <img loading="lazy" class="service-thumb mx-auto mb-4" src="assets/images/services/5.jpg" alt="التحكم بالدخول">
+                <h3 class="text-xl font-bold text-heading-blue mb-3">التحكم بالدخول</h3>
+                <p class="text-body-gray-blue mb-4">بصمة – بطاقة – وجه – بوابات – أقفال ذكية.</p>
+                <button onclick="openService('access')" class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">
+                  عرض
+                </button>
+              </div>
+            </div>
+
+            <!--===== الشبكات =====-->
+            <div class="service-card flex-none w-80 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-6 shadow-2xl hover:shadow-primary/20 transition-all duration-300"
+              style="scroll-snap-align: start;" data-service="network">
+              <div class="text-center">
+                <img loading="lazy" class="service-thumb mx-auto mb-4" src="assets/images/services/4.jpg" alt="أنظمة الشبكات">
+                <h3 class="text-xl font-bold text-heading-blue mb-3">أنظمة الشبكات</h3>
+                <p class="text-body-gray-blue mb-4">شبكات سلكية – واي فاي – فايبر – غرف سيرفرات.</p>
+                <button onclick="openService('network')" class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">
+                  عرض
+                </button>
+              </div>
+            </div>
+
+            <!--===== الصوتيات =====-->
+            <div class="service-card flex-none w-80 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-6 shadow-2xl hover:shadow-primary/20 transition-all duration-300"
+              style="scroll-snap-align: start;" data-service="audio">
+              <div class="text-center">
+                <img loading="lazy" class="service-thumb mx-auto mb-4" src="assets/images/services/5.jpg" alt="أنظمة الصوتيات">
+                <h3 class="text-xl font-bold text-heading-blue mb-3">أنظمة الصوتيات</h3>
+                <p class="text-body-gray-blue mb-4">سماعات المساجد – قاعات – مكبرات – PA System.</p>
+                <button onclick="openService('audio')" class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">
+                  عرض
+                </button>
+              </div>
+            </div>
+
+            <!--===== الانتركم =====-->
+            <div class="service-card flex-none w-80 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-6 shadow-2xl hover:shadow-primary/20 transition-all duration-300"
+              style="scroll-snap-align: start;" data-service="intercom">
+              <div class="text-center">
+                <img loading="lazy" class="service-thumb mx-auto mb-4" src="assets/images/services/6.jpg" alt="أنظمة الانتركم">
+                <h3 class="text-xl font-bold text-heading-blue mb-3">أنظمة الانتركم</h3>
+                <p class="text-body-gray-blue mb-4">مرئي – صوتي – IP – وذن الهواتف.</p>
+                <button onclick="openService('intercom')" class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">
+                  عرض
+                </button>
+              </div>
+            </div>
+
+            <!--===== السنترالات =====-->
+            <div class="service-card flex-none w-80 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-6 shadow-2xl hover:shadow-primary/20 transition-all duration-300"
+              style="scroll-snap-align: start;" data-service="pbx">
+              <div class="text-center">
+                <img loading="lazy" class="service-thumb mx-auto mb-4" src="assets/images/services/7.jpg" alt="أنظمة السنترالات">
+                <h3 class="text-xl font-bold text-heading-blue mb-3">أنظمة السنترالات</h3>
+                <p class="text-body-gray-blue mb-4">IP-PBX – تحويلات – IVR – تسجيل مكالمات.</p>
+                <button onclick="openService('pbx')" class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">
+                  عرض
+                </button>
+              </div>
+            </div>
+
+            <!--===== الشاشات والقاعات =====-->
+            <div class="service-card flex-none w-80 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-6 shadow-2xl hover:shadow-primary/20 transition-all duration-300"
+              style="scroll-snap-align: start;" data-service="screens">
+              <div class="text-center">
+                <img loading="lazy" class="service-thumb mx-auto mb-4" src="assets/images/services/8.png" alt="الشاشات والقاعات">
+                <h3 class="text-xl font-bold text-heading-blue mb-3">الشاشات والقاعات</h3>
+                <p class="text-body-gray-blue mb-4">Video Wall – بروجيكتور – شاشات ذكية.</p>
+                <button onclick="openService('screens')" class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">
+                  عرض
+                </button>
+              </div>
+            </div>
+
+            <!--===== الحضور والانصراف =====-->
+            <div class="service-card flex-none w-80 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-6 shadow-2xl hover:shadow-primary/20 transition-all duration-300"
+              style="scroll-snap-align: start;" data-service="attendance">
+              <div class="text-center">
+                <img loading="lazy" class="service-thumb mx-auto mb-4" src="assets/images/services/9.jpg" alt="الحضور والانصراف">
+                <h3 class="text-xl font-bold text-heading-blue mb-3">الحضور والانصراف</h3>
+                <p class="text-body-gray-blue mb-4">بصمة – وجه – كارت – ربط أنظمة المؤسسات.</p>
+                <button onclick="openService('attendance')" class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">
+                  عرض
+                </button>
+              </div>
+            </div>
+
+            <!--===== المنزل الذكي =====-->
+            <div class="service-card flex-none w-80 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl p-6 shadow-2xl hover:shadow-primary/20 transition-all duration-300"
+              style="scroll-snap-align: start;" data-service="smart">
+              <div class="text-center">
+                <img loading="lazy" class="service-thumb mx-auto mb-4" src="assets/images/services/10.jpg" alt="المنزل الذكي">
+                <h3 class="text-xl font-bold text-heading-blue mb-3">المنزل الذكي</h3>
+                <p class="text-body-gray-blue mb-4">إضاءة – أقفال – ستائر – تحكم بالكامل من الجوال.</p>
+                <button onclick="openService('smart')" class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">
+                  عرض
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logos Section -->
+    <section id="logos" class="section">
+      <div class="container">
+        <h2 class="section-title"></h2>
+        <div class="logos-row" style="display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap;">
+          <img src="assets/images/logo/1.png" alt="Logo 1" style="max-height: 80px;">
+          <img src="assets/images/logo/2.png" alt="Logo 2" style="max-height: 80px;">
+          <img src="assets/images/logo/3.png" alt="Logo 3" style="max-height: 80px;">
+          <img src="assets/images/logo/4.png" alt="Logo 4" style="max-height: 80px;">
+          <img src="assets/images/logo/5.png" alt="Logo 5" style="max-height: 80px;">
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white relative overflow-hidden">
+      <div class="glow-circle bg-primary top-10 left-10"></div>
+      <div class="glow-circle bg-accent top-40 right-20"></div>
+      <div class="glow-circle bg-accent-turquoise bottom-20 left-1/4"></div>
+      <div class="glow-circle bg-primary bottom-10 right-10"></div>
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+          <h4 class="text-sm font-bold leading-normal tracking-[0.015em] px-4 py-1 bg-primary/10 text-primary rounded-full">أعمالنا المميزة</h4>
+          <h2 class="text-4xl md:text-5xl font-bold text-heading-blue mb-4 font-display">مشاريعنا الناجحة</h2>
+          <p class="text-body-gray-blue text-lg max-w-2xl mx-auto">فخورون بخدمة مجموعة متنوعة من العملاء في القطاعات التعليمية، الحكومية، التجارية والخدمية بأعلى معايير الجودة والاحترافية</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 mt-12 sm:mt-16">
+          <!-- Featured Project -->
+          <div class="md:col-span-2 lg:col-span-3 flex flex-col md:flex-row gap-6 sm:gap-8 p-6 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl shadow-2xl">
+            <div class="w-full md:w-1/2 aspect-video bg-cover bg-center rounded-lg" style="background-image: url('assets/images/project.image/4.jpeg');"></div>
+            <div class="w-full md:w-1/2 flex flex-col justify-center">
+              <div class="flex flex-col gap-4">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-primary bg-primary/10 px-3 py-1 rounded-full">تعليمي</span>
+                  <h3 class="text-2xl sm:text-3xl font-bold mt-3 text-heading-blue">جامعة المجمعة</h3>
+                  <p class="text-body-gray-blue mt-1 text-base">تركيب نظام أمني متكامل يشمل أكثر من 150 كاميرا مراقبة عالية الدقة، أنظمة التحكم بالدخول، وغرف مراقبة مركزية لضمان سلامة الطلاب والكادر التعليمي على مدار الساعة.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-white/20">
+                  <div class="flex items-center gap-3">
+                    <div class="flex items-center justify-center size-10 rounded-full bg-primary/10 text-primary">
+                      <span class="material-symbols-outlined">videocam</span>
+                    </div>
+                    <div>
+                      <p class="font-bold text-lg text-heading-blue">+150</p>
+                      <p class="text-sm text-body-gray-blue">كاميرا مراقبة</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <div class="flex items-center justify-center size-10 rounded-full bg-primary/10 text-primary">
+                      <span class="material-symbols-outlined">security</span>
+                    </div>
+                    <div>
+                      <p class="font-bold text-lg text-heading-blue">12</p>
+                      <p class="text-sm text-body-gray-blue">نقاط دخول مؤمنة</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <div class="flex items-center justify-center size-10 rounded-full bg-primary/10 text-primary">
+                      <span class="material-symbols-outlined">dashboard</span>
+                    </div>
+                    <div>
+                      <p class="font-bold text-lg text-heading-blue">3</p>
+                      <p class="text-sm text-body-gray-blue">غرف مراقبة</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Other Projects -->
+          <div class="flex flex-col gap-4 p-6 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl shadow-2xl hover:shadow-primary/20 transition-all duration-300">
+            <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" style="background-image: url('assets/images/project.image/1.jpeg');"></div>
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-green-500 bg-green-500/10 px-3 py-1 rounded-full">خدمي</span>
+              <h3 class="text-xl font-bold mt-3 text-heading-blue">مركز التمكين الشامل - الزلفي</h3>
+              <p class="text-body-gray-blue mt-1 text-sm">حلول أمنية ذكية لمركز رعاية ذوي الاحتياجات الخاصة، تتضمن كاميرات مراقبة داخلية وخارجية، أنظمة إنذار متقدمة، ومراقبة مباشرة عبر التطبيق لضمان بيئة آمنة ومريحة.</p>
+            </div>
+            <ul class="flex flex-col gap-3 pt-4 border-t border-white/20 mt-auto">
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">videocam</span>
+                <span class="text-sm text-body-gray-blue">نظام مراقبة عالي الدقة</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">archive</span>
+                <span class="text-sm text-body-gray-blue">تسجيل مستمر وأرشفة آمنة</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">support</span>
+                <span class="text-sm text-body-gray-blue">صيانة دورية ودعم فني</span>
+              </li>
+            </ul>
+            <button class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">شاهد التفاصيل</button>
+          </div>
+
+          <div class="flex flex-col gap-4 p-6 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl shadow-2xl hover:shadow-primary/20 transition-all duration-300">
+            <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" style="background-image: url('assets/images/project.image/3.jpeg');"></div>
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-green-500 bg-green-500/10 px-3 py-1 rounded-full">خدمي</span>
+              <h3 class="text-xl font-bold mt-3 text-heading-blue">مركز التمكين الشامل - الأحساء</h3>
+              <p class="text-body-gray-blue mt-1 text-sm">نظام أمني شامل مصمم خصيصاً لبيئة رعاية صحية واجتماعية، يتضمن تغطية كاملة للمرافق الداخلية والخارجية مع تقنيات التعرف على الحركة والتنبيهات الفورية.</p>
+            </div>
+            <ul class="flex flex-col gap-3 pt-4 border-t border-white/20 mt-auto">
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">videocam</span>
+                <span class="text-sm text-body-gray-blue">نظام مراقبة عالي الدقة</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">archive</span>
+                <span class="text-sm text-body-gray-blue">تسجيل مستمر وأرشفة آمنة</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">support</span>
+                <span class="text-sm text-body-gray-blue">صيانة دورية ودعم فني</span>
+              </li>
+            </ul>
+            <button class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">شاهد التفاصيل</button>
+          </div>
+
+          <div class="flex flex-col gap-4 p-6 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl shadow-2xl hover:shadow-primary/20 transition-all duration-300">
+            <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" style="background-image: url('assets/images/project.image/5.jpeg');"></div>
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-orange-500 bg-orange-500/10 px-3 py-1 rounded-full">تجاري</span>
+              <h3 class="text-xl font-bold mt-3 text-heading-blue">التعاونية - الزلفي</h3>
+              <p class="text-body-gray-blue mt-1 text-sm">حماية متكاملة لمركز تسوق كبير تشمل كاميرات مراقبة HD، أنظمة إنذار ضد السرقة، مراقبة نقاط البيع، وتسجيل مستمر لحماية البضائع والعملاء والموظفين.</p>
+            </div>
+            <ul class="flex flex-col gap-3 pt-4 border-t border-white/20 mt-auto">
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">videocam</span>
+                <span class="text-sm text-body-gray-blue">نظام مراقبة عالي الدقة</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">archive</span>
+                <span class="text-sm text-body-gray-blue">تسجيل مستمر وأرشفة آمنة</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">support</span>
+                <span class="text-sm text-body-gray-blue">صيانة دورية ودعم فني</span>
+              </li>
+            </ul>
+            <button class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">شاهد التفاصيل</button>
+          </div>
+
+          <div class="flex flex-col gap-4 p-6 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl shadow-2xl hover:shadow-primary/20 transition-all duration-300">
+            <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" style="background-image: url('assets/images/pro7.webp');"></div>
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-blue-500 bg-blue-500/10 px-3 py-1 rounded-full">حكومي</span>
+              <h3 class="text-xl font-bold mt-3 text-heading-blue">بلدية الزلفي</h3>
+              <p class="text-body-gray-blue mt-1 text-sm">مشروع حكومي متكامل يشمل تأمين المباني الإدارية، المرافق العامة، والمواقع الحيوية بنظام مراقبة موحد، غرفة تحكم مركزية، وتقنيات التسجيل المتقدمة.</p>
+            </div>
+            <ul class="flex flex-col gap-3 pt-4 border-t border-white/20 mt-auto">
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">videocam</span>
+                <span class="text-sm text-body-gray-blue">نظام مراقبة عالي الدقة</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">archive</span>
+                <span class="text-sm text-body-gray-blue">تسجيل مستمر وأرشفة آمنة</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">support</span>
+                <span class="text-sm text-body-gray-blue">صيانة دورية ودعم فني</span>
+              </li>
+            </ul>
+            <button class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">شاهد التفاصيل</button>
+          </div>
+
+          <div class="flex flex-col gap-4 p-6 bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl shadow-2xl hover:shadow-primary/20 transition-all duration-300">
+            <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" style="background-image: url('assets/images/pro8.webp');"></div>
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-orange-500 bg-orange-500/10 px-3 py-1 rounded-full">تجاري</span>
+              <h3 class="text-xl font-bold mt-3 text-heading-blue">مول دومة الجندل</h3>
+              <p class="text-body-gray-blue mt-1 text-sm">حل أمني عصري لمجمع تجاري كبير يتضمن مراقبة شاملة للمداخل والممرات ومواقف السيارات، نظام إنذار حريق متطور، وربط مباشر مع غرفة العمليات للاستجابة الفورية.</p>
+            </div>
+            <ul class="flex flex-col gap-3 pt-4 border-t border-white/20 mt-auto">
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">videocam</span>
+                <span class="text-sm text-body-gray-blue">نظام مراقبة عالي الدقة</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">archive</span>
+                <span class="text-sm text-body-gray-blue">تسجيل مستمر وأرشفة آمنة</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl">support</span>
+                <span class="text-sm text-body-gray-blue">صيانة دورية ودعم فني</span>
+              </li>
+            </ul>
+            <button class="bg-white text-orange-300 px-6 py-2 rounded-full hover:bg-orange-100 transition-colors">شاهد التفاصيل</button>
+          </div>
+        </div>
+        <div class="mt-24 bg-gradient-to-r from-primary to-orange-600 rounded-3xl p-8 sm:p-12 text-center text-white shadow-2xl flex flex-col items-center">
+          <h2 class="text-3xl sm:text-4xl font-bold leading-tight tracking-tight">هل لديك مشروع؟</h2>
+          <p class="text-white/90 mt-4 max-w-xl text-base">نحن جاهزون لتقديم استشارة مجانية وتصميم نظام أمني مخصص يناسب احتياجاتك</p>
+          <div class="flex flex-wrap justify-center gap-4 mt-8">
+            <a href="#contact" class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-6 bg-white text-orange-300 font-bold leading-normal tracking-[0.015em] hover:bg-orange-100 transition-colors">
+              <span class="truncate">تواصل معنا الآن</span>
+            </a>
+            <a href="tel:0502604783" class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-6 bg-white text-orange-300 font-bold leading-normal tracking-[0.015em] hover:bg-orange-100 transition-colors">
+              <span class="truncate">📞 اتصل: 0502604783</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal">
+      <div class="modal-content project-modal-content">
+        <button class="close-btn" id="close-modal">&times;</button>
+        <div class="project-modal-image">
+          <img id="modal-image" src="" alt="">
+        </div>
+        <div class="project-modal-details">
+          <h3 id="modal-title"></h3>
+          <p id="modal-description"></p>
+          <ul id="modal-features"></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service Modal -->
+    <div id="service-modal" class="modal">
+      <div class="modal-content service-modal-content">
+        <button class="close-btn" id="close-service-modal">&times;</button>
+        <div class="service-modal-header">
+          <h3 id="service-modal-title"></h3>
+        </div>
+        <div class="service-modal-body">
+          <div class="service-modal-image">
+              <img loading="lazy" id="service-modal-image" src="" alt="">
+            </div>
+          <div class="service-modal-details">
+            <p id="service-modal-description"></p>
+            <div class="service-modal-features">
+              <h4>المميزات:</h4>
+              <ul id="service-modal-features-list"></ul>
+            </div>
+            <div class="service-modal-benefits">
+              <h4>الفوائد:</h4>
+              <ul id="service-modal-benefits-list"></ul>
+            </div>
+          </div>
+        </div>
+        <div class="service-modal-footer">
+          <button onclick="closeServiceModal()" class="btn btn-secondary">إغلاق</button>
+          <a href="#contact" id="modal-request-btn" class="btn btn-primary">اطلب الخدمة</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <h2 class="section-title">آراء العملاء</h2>
+        <div class="testimonials-grid">
+          <div class="card testimonial-card">
+            <p class="testimonial-text">"خدمة ممتازة وفريق محترف. تم تركيب نظام أمني متكامل في مجمعنا التجاري بكفاءة عالية وفي وقت قياسي."</p>
+            <div class="testimonial-author">
+              <img src="assets/images/log.jpeg" alt="أحمد محمد">
+              <div>
+                <h4>أحمد محمد</h4>
+                <span>مدير مجمع ض </span>
+              </div>
+            </div>
+          </div>
+          <div class="card testimonial-card">
+            <p class="testimonial-text">"نحن راضون جداً عن الخدمة. الأنظمة تعمل بكفاءة وفريق الصيانة متجاوب دائماً."</p>
+            <div class="testimonial-author">
+              <img src="assets/images/log.jpeg" alt="فاطمة علي">
+              <div>
+                <h4>فاطمة علي</h4>
+                <span>مالكة فيلا</span>
+              </div>
+            </div>
+          </div>
+          <div class="card testimonial-card">
+            <p class="testimonial-text">"شركة موثوقة ومحترفة. ساعدونا في تأمين مكاتبنا بأحدث التقنيات الأمنية."</p>
+            <div class="testimonial-author">
+              <img src="assets/images/log.jpeg" alt="محمد عبدالله">
+              <div>
+                <h4>محمد عبدالله</h4>
+                <span>مدير شركة</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">تواصل معنا</h2>
+        <div class="contact-grid">
+          <div class="card">
+            <h3 class="mt-0 font-bold" style="color: var(--primary); margin-bottom: 24px;">احصل على عرض سعر مجاني</h3>
+            <form onsubmit="handleSubmit(event)">
+              <div class="row">
+                <div class="col">
+                  <label for="name">الاسم الكامل</label>
+                  <input type="text" id="name" name="name" required>
+                </div>
+                <div class="col">
+                  <label for="phone">رقم الهاتف</label>
+                  <input type="tel" id="phone" name="phone" required>
+                </div>
+              </div>
+              <div>
+                <label for="email">البريد الإلكتروني</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div>
+                <label for="service">نوع الخدمة المطلوبة</label>
+                <select id="service" name="service" required>
+                  <option value="">اختر الخدمة</option>
+                  <option value="cctv">كاميرات المراقبة</option>
+                  <option value="alarm">أنظمة الإنذار</option>
+                  <option value="access">التحكم بالدخول</option>
+                  <option value="network">أنظمة الشبكات</option>
+                  <option value="audio">أنظمة الصوتيات</option>
+                  <option value="intercom">أنظمة الانتركم</option>
+                  <option value="pbx">أنظمة السنترالات</option>
+                  <option value="screens">الشاشات والقاعات</option>
+                  <option value="attendance">الحضور والانصراف</option>
+                  <option value="smart">المنزل الذكي</option>
+                  <option value="maintenance">صيانة ودعم</option>
+                </select>
+              </div>
+              <div>
+                <label for="message">تفاصيل المشروع</label>
+                <textarea id="message" name="message" placeholder="اكتب تفاصيل مشروعك هنا..."></textarea>
+              </div>
+              <button type="submit" class="btn-submit">إرسال الطلب</button>
+            </form>
+          </div>
+          <div class="card">
+            <h3 class="mt-0 font-bold" style="color: var(--primary); margin-bottom: 24px;">معلومات التواصل</h3>
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="contact-icon">📞</div>
+                <div class="contact-details">
+                  <h4>الهاتف</h4>
+                  <p>050 260 4783</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">✉️</div>
+                <div class="contact-details">
+                  <h4>البريد الإلكتروني</h4>
+                  <p>sales-department@atadnet.info</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div class="contact-details">
+                  <h4>العنوان</h4>
+                  <p>الرياض  العلياء</p>
+                  <dr></dr>
+                  <p>الرياض - الزلفي</p>
+                </div>
+                
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">🕒</div>
+                <div class="contact-details">
+                  <h4>ساعات العمل</h4>
+                  <p>السبت - الخميس: 8:00 ص - 6:00 م</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+      <div class="container">
+        <h2 class="section-title">الأسئلة الشائعة</h2>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>هل تقدمون خدمة التركيب في جميع مناطق المملكة؟</span>
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            <p>نعم، نقدم خدماتنا في جميع مناطق المملكة العربية السعودية، من خلال فرق فنية مدربة ومجهزة بأحدث الأدوات.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>ما هي مدة الضمان على الأنظمة؟</span>
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            <p>نوفر ضماناً يصل إلى 3 سنوات على الأجهزة، وضماناً مدى الحياة على التركيب والبرمجة عند الاشتراك في عقد الصيانة السنوي.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>هل يمكنني مراقبة الكاميرات من خارج المنزل؟</span>
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            <p>بالتأكيد! جميع أنظمتنا تدعم المراقبة عن بعد عبر تطبيق خاص على الهاتف الذكي أو الحاسوب من أي مكان في العالم.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>كم يستغرق تركيب نظام كامل؟</span>
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            <p>يعتمد ذلك على حجم المشروع، لكن في المتوسط: المنازل (1-2 يوم)، المتاجر (2-3 أيام)، والمنشآت الكبيرة (5-10 أيام).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <p>&copy; 2024 سمسار التقنية لأنظمة الأمن والمراقبة. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Splash Screen
+    window.addEventListener('load', () => {
+      const splash = document.getElementById('splash-screen');
+      const bar = document.querySelector('.loader-bar');
+      setTimeout(() => bar.style.width = '100%', 500);
+      setTimeout(() => {
+        splash.style.opacity = '0';
+        setTimeout(() => splash.style.display = 'none', 500);
+      }, 2500);
+    });
+
+    // Form Submit
+    function handleSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const html = form.innerHTML;
+      form.innerHTML = `
+        <div style="text-align:center;padding:40px 20px">
+          <div style="font-size:48px;margin-bottom:16px">✅</div>
+          <h3 style="color:var(--accent);margin:0 0 8px">تم إرسال طلبك بنجاح!</h3>
+          <p style="color:var(--gray);margin:0">سنتواصل معك خلال 24 ساعة</p>
+        </div>
+      `;
+      setTimeout(() => form.innerHTML = html, 3000);
+    }
+
+    // Smooth Scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+
+
+    // FAQ Toggle
+    document.querySelectorAll('.faq-question').forEach(q => {
+      q.addEventListener('click', () => {
+        const item = q.parentElement;
+        item.classList.toggle('active');
+        const icon = q.querySelector('span:last-child');
+        icon.textContent = item.classList.contains('active') ? '−' : '+';
+      });
+    });
+
+    // Floating Shop: one-time pulse to draw attention (removed on interact)
+    (function() {
+      const shop = document.querySelector('.floating-shop-now');
+      if (!shop) return;
+      // add pulse for a short period on first load
+      shop.classList.add('pulse');
+      const removePulse = () => shop.classList.remove('pulse');
+      const t = setTimeout(removePulse, 5000);
+      // remove early on user interaction
+      const stop = () => { clearTimeout(t); removePulse(); };
+      shop.addEventListener('click', stop, { once: true });
+      shop.addEventListener('focus', stop, { once: true });
+      shop.addEventListener('touchstart', stop, { once: true });
+      // small accessibility: allow keyboard access key 's' (optional)
+      if (!shop.hasAttribute('accesskey')) shop.setAttribute('accesskey', 's');
+      // Also enable global key 's' activation when user is not typing in a form field
+      const navShop = document.querySelector('.nav-shop-now');
+      function isTyping() {
+        const el = document.activeElement;
+        if (!el) return false;
+        const tag = el.tagName.toLowerCase();
+        return tag === 'input' || tag === 'textarea' || el.isContentEditable;
+      }
+      window.addEventListener('keydown', (e) => {
+        // Ignore when meta/ctrl/alt pressed or user is typing
+        if (e.key.toLowerCase() !== 's' || e.altKey || e.ctrlKey || e.metaKey || isTyping()) return;
+        // Prevent accidental typing; trigger shop focus/click
+        e.preventDefault();
+        if (navShop) {
+          navShop.focus();
+          navShop.click();
+        } else if (shop) {
+          shop.focus();
+          shop.click();
+        }
+      });
+    })();
+
+    // Service modal: data, open and close handlers
+    (function() {
+      const servicesData = {
+        cctv: {
+          title: 'كاميرات المراقبة',
+          image: 'assets/images/services/1.jpg',
+          description: 'حلول مراقبة متكاملة بدقة عالية، رؤية ليلية، وتحليل فيديو متقدم لضمان تغطية شاملة.',
+          features: [
+            'دقة 4K / HD عالية',
+            'رؤية ليلية متقدمة (IR)',
+            'تحليل حركة وذكاء اصطناعي',
+            'تخزين محلي وسحابي',
+            'وصول ومراقبة عن بُعد عبر التطبيق'
+          ],
+          types: ['كاميرات ثابتة (Bullet)', 'كاميرات قبة (Dome)', 'كاميرات قابلة للدوران (PTZ)', 'كاميرات حرارية', 'كاميرات داخلية/خارجية']
+        },
+        alarm: {
+          title: 'أنظمة الإنذار',
+          image: 'assets/images/services/2.jpg',
+          description: 'أنظمة إنذار متقدمة ضد الاقتحام والحريق مع امكانية الربط بغرف التحكم والاستجابة.',
+          features: ['كشف اقتحام وحركة', 'كشف حريق ودخان', 'إشعارات فورية وربط بخدمات الطوارئ', 'صيانة ودعم مستمر'],
+          types: ['إنذار سلكي', 'إنذار لاسلكي', 'إنذار منزلي ذكي', 'إنذار صناعي']
+        },
+        access: {
+          title: 'التحكم بالدخول',
+          image: 'assets/images/services/3.jpg',
+          description: 'حلول متقدمة للتحكم بالدخول بصيغ متعددة (بصمة، بطاقة، وجه) مع إدارة مستخدمين مرنة.',
+          features: ['بصمة وقياسات حيوية', 'بطاقة ذكية وتكامل مع البوابات', 'سجلات دخول مفصلة', 'تكامل مع كاميرات ومراقبة'],
+          types: ['بوابات دخول', 'أقفال ذكية', 'قارئات بصمة/بطاقة', 'نظام إدارة دخول (Access Control)']
+        },
+        network: {
+          title: 'أنظمة الشبكات',
+          image: 'assets/images/services/4.jpg',
+          description: 'بنى تحتية شبكية آمنة وسريعة تشمل LAN، Wi‑Fi احترافي، وفايبر للمؤسسات.',
+          features: ['شبكات سلكية عالية السرعة', 'واي فاي مؤمن وذكي', 'حماية وشبكات VLAN', 'حلول غرف السيرفرات'],
+          types: ['شبكات داخلية (LAN)', 'شبكات Wi‑Fi للمكاتب', 'وصلات فيبر وألياف', 'حلول غرف سيرفر']
+        },
+        audio: {
+          title: 'أنظمة الصوتيات',
+          image: 'assets/images/services/5.jpg',
+          description: 'تصميم وتركيب حلول صوتية للمساجد، القاعات، والمجمعات التجارية بجودة احترافية.',
+          features: ['توزيع صوت مركزي', 'سماعات داخلية وخارجية', 'تحكم رقمي وموازن', 'تركيب متوافق مع المساحات الكبيرة'],
+          types: ['PA System', 'سماعات سقف/حائط', 'مضخمات صوت', 'حلول قاعات الصوت']
+        },
+        intercom: {
+          title: 'أنظمة الانتركم',
+          image: 'assets/images/services/6.jpg',
+          description: 'أنظمة انتركم مرئي وصوتي متكاملة مع فتح الأبواب وإمكانية الربط بالهواتف.',
+          features: ['انتركم مرئي وصوتي', 'فتح أبواب عن بعد', 'تكامل مع هواتف ذكية'],
+          types: ['انتركم IP', 'انتركم مرئي', 'انتركم صوتي']
+        },
+        pbx: {
+          title: 'أنظمة السنترالات',
+          image: 'assets/images/services/7.jpg',
+          description: 'حلول اتصالات داخلية (IP‑PBX) لربط الفروع، تسجيل المكالمات، وأنظمة IVR متقدمة.',
+          features: ['IP‑PBX كامل', 'تسجيل المكالمات وإحصاءات', 'نظام IVR وقوائم صوتية'],
+          types: ['حل PBX سحابي', 'PBX داخلي للشركات']
+        },
+        screens: {
+          title: 'الشاشات والقاعات',
+          image: 'assets/images/services/8.png',
+          description: 'شاشات عرض، Video Wall، وبروجيكتورات مصممة لتجربة مشاهدة احترافية في القاعات.',
+          features: ['شاشات بدقة عالية', 'تركيب Video Wall', 'حلول عرض للمؤتمرات والفعاليات'],
+          types: ['شاشات LED', 'Video Wall', 'بروجيكتور احترافي']
+        },
+        attendance: {
+          title: 'الحضور والانصراف',
+          image: 'assets/images/services/9.jpg',
+          description: 'أنظمة حضور وانصراف متقدمة مع تقارير دورية وربط بأنظمة الرواتب والإدارة.',
+          features: ['تتبع حضور آلي', 'تقارير وتصدير بيانات', 'دعم بصمة/وجه/بطاقة'],
+          types: ['أجهزة بصمة', 'أنظمة تعرف على الوجه', 'بطاقات حضور']
+        },
+        smart: {
+          title: 'المنزل الذكي',
+          image: 'assets/images/services/10.jpg',
+          description: 'حلول المنزل الذكي للتحكم بالإضاءة، الستائر، الأقفال، والمراقبة من الهاتف بسهولة.',
+          features: ['تحكم عن بعد عبر تطبيق', 'أتمتة المشاهد والجدولة', 'تكامل مع أنظمة الأمن'],
+          types: ['إضاءة ذكية', 'أقفال ذكية', 'ستائر ومشغلات ذكية', 'منصات تحكم مركزية']
+        }
+      };
+
+      function openService(id) {
+        const info = servicesData[id];
+        if (!info) return console.warn('Unknown service', id);
+        const modal = document.getElementById('service-modal');
+        const title = document.getElementById('service-modal-title');
+        const img = document.getElementById('service-modal-image');
+        const desc = document.getElementById('service-modal-description');
+        const featuresList = document.getElementById('service-modal-features-list');
+        const benefitsList = document.getElementById('service-modal-benefits-list');
+
+        title.textContent = info.title || '';
+        img.src = info.image || '';
+        img.alt = info.title || '';
+        desc.textContent = info.description || '';
+
+        featuresList.innerHTML = '';
+        (info.features || []).forEach(f => {
+          const li = document.createElement('li');
+          li.textContent = f;
+          featuresList.appendChild(li);
+        });
+
+        benefitsList.innerHTML = '';
+        (info.types || []).forEach(t => {
+          const li = document.createElement('li');
+          li.textContent = t;
+          benefitsList.appendChild(li);
+        });
+
+        modal.classList.add('open');
+        // trap focus optionally
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeServiceModal() {
+        const modal = document.getElementById('service-modal');
+        if (!modal) return;
+        modal.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      // expose globally for inline onclick handlers
+      window.openService = openService;
+      window.closeServiceModal = closeServiceModal;
+
+      // close button and overlay click
+      const closeBtn = document.getElementById('close-service-modal');
+      if (closeBtn) closeBtn.addEventListener('click', closeServiceModal);
+      const modalEl = document.getElementById('service-modal');
+      if (modalEl) modalEl.addEventListener('click', (e) => { if (e.target === modalEl) closeServiceModal(); });
+      // close on ESC
+      window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeServiceModal(); });
+    })();
+
+    // Prefill contact form when user requests service from modal
+    (function() {
+      const reqBtn = document.getElementById('modal-request-btn');
+      const contactSection = document.getElementById('contact');
+      const serviceSelect = document.getElementById('service');
+      const nameInput = document.getElementById('name');
+      if (!reqBtn || !serviceSelect) return;
+
+      // When modal opens, openService sets data-service on this button
+      // Attach click handler to scroll to contact and set the select value
+      reqBtn.addEventListener('click', (e) => {
+        // allow normal anchor but enhance behavior
+        const svc = reqBtn.dataset.service;
+        if (svc) {
+          e.preventDefault();
+          // close modal if open
+          const modal = document.getElementById('service-modal');
+          if (modal && modal.classList.contains('open')) modal.classList.remove('open');
+          document.body.style.overflow = '';
+          // scroll to contact smoothly
+          if (contactSection) contactSection.scrollIntoView({ behavior: 'smooth' });
+          // set value when available
+          setTimeout(() => {
+            const opt = Array.from(serviceSelect.options).find(o => o.value === svc);
+            if (opt) serviceSelect.value = svc;
+            if (nameInput) nameInput.focus();
+          }, 450);
+        }
+      });
+
+      // expose helper to set the dataset when modal opens
+      const originalOpen = window.openService;
+      if (originalOpen) {
+        window.openService = function(id) {
+          // call original
+          originalOpen(id);
+          // set data-service attribute
+          if (reqBtn) reqBtn.dataset.service = id;
+        }
+      }
+    })();
+  </script>
+  <script src="services-carousel.js" defer></script>
+</body>
+</html>
